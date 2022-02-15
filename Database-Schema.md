@@ -68,6 +68,5 @@
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 
-* `user_id` references `users.id`  
 * `place_id` references `places.id`  
 
