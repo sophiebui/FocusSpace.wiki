@@ -1,4 +1,4 @@
-![Focusbnb](https://user-images.githubusercontent.com/90008924/154125879-e2a61019-b88a-4c73-8e9b-9d42387eb49b.png)
+![Focusbnb](https://user-images.githubusercontent.com/90008924/154148322-7f27cf8b-8783-4a6f-8aff-fae25eca9ea5.png)
 [DB Digram](https://dbdiagram.io/d/620b47ac85022f4ee5957b3f)
 ## Users
 |column name| data type| detail |
