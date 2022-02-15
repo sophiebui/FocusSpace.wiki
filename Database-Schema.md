@@ -35,8 +35,8 @@
 | id | integer | not null, primary key |
 | user_id | integer | not null, foreign key |
 | place_id| integer | not null, foreign key |
-| start_date| datetime | not null |
-| end_date| datetime | not null |
+| start_date| date| not null |
+| end_date| date| not null |
 | guests | int | not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
