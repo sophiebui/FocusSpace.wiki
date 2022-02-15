@@ -24,7 +24,7 @@
 * Authenticated users can edit a review that they have created
 * Authenticated users can delete a review that they have created
 
-## Search
+## 5. Search
 * Unauthenticated and authenticated users can view the search bar on the home page
 * Unauthenticated and authenticated users can enter a search query and view the results of all of the places that match their query
 
