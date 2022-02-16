@@ -1,1 +1,1 @@
-Welcome to the Focusbnb wiki!
+Welcome to the FocusSpace wiki!
