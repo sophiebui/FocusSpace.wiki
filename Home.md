@@ -11,4 +11,6 @@ List of user stories for each feature and their respective acceptance criteria
 ## [Database Schema](https://github.com/sophiebui/FocusSpace/wiki/Database-Schema)
 Schema of the PostgresQL database
 
+## [API Documentation](https://github.com/sophiebui/FocusSpace/wiki/API-Routes)
+API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
