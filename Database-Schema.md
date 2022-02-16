@@ -18,6 +18,7 @@
 | id | integer | not null, primary key |
 | user_id | integer | not null, foreign key |
 | name | varchar(64) | not null |
+| description| varchar(256) | not null |
 | address | varchar | not null |
 | city | varchar | not null |
 | state | varchar | not null |
