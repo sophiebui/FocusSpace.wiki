@@ -1,4 +1,4 @@
-![Focusbnb](https://user-images.githubusercontent.com/90008924/154148322-7f27cf8b-8783-4a6f-8aff-fae25eca9ea5.png)
+![FocusSpace](https://user-images.githubusercontent.com/90008924/154189531-47a2897d-bd1d-4757-ae73-8e8e5027ff65.png)
 [DB Digram](https://dbdiagram.io/d/620b47ac85022f4ee5957b3f)
 ## Users
 |column name| data type| detail |
@@ -36,8 +36,9 @@
 | id | integer | not null, primary key |
 | user_id | integer | not null, foreign key |
 | place_id| integer | not null, foreign key |
-| start_date| date| not null |
-| end_date| date| not null |
+| date| date | not null |
+| time | time | not null |
+| duration | int| not null |
 | guests | int | not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
