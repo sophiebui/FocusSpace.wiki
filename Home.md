@@ -2,7 +2,7 @@
 
 FocusSpace, a project inspired by [Airbnb](https://www.airbnb.com/), is a rental website for renting out study space or conference rooms.
 
-## [Feature List](https://github.com/DanielLaV/study_buddy/wiki/Feature-List)
+## [Feature List](https://github.com/sophiebui/FocusSpace/wiki/Feature-List)
 List of features needed for the minimum viable product, MVP
 
 ## [User Stories](https://github.com/sophiebui/FocusSpace/wiki/User-Stories)
